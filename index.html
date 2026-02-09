@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>🎪 רן הבדרן - צחוקים בלי סוף לילדים!</title>
+<link href="https://fonts.googleapis.com/css2?family=Rubik+Bubbles&family=Rubik:wght@400;700;900&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--fun-yellow:#FFD700;--fun-pink:#FF69B4;--fun-blue:#00BFFF;--fun-green:#32CD32;--fun-orange:#FF6347;--fun-purple:#9B59B6}
+body{font-family:'Rubik',sans-serif;overflow-x:hidden;background:#FFF8E7}
+.hero{min-height:100vh;background:linear-gradient(135deg,#FF9A9E 0%,#FECFEF 30%,#A8EDEA 60%,#FED6E3 100%);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;position:relative;overflow:hidden}
+.hero::before{content:'';position:absolute;top:0;left:0;right:0;bottom:0;background:url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.15'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E")}
+.logo-title{font-family:'Rubik Bubbles',cursive;font-size:clamp(3rem,8vw,7rem);color:#FF6347;text-shadow:4px 4px 0 #FFD700,-2px -2px 0 #FF69B4,6px 6px 0 rgba(0,0,0,0.1);animation:bounce 2s infinite;position:relative;z-index:1}
+.subtitle{font-size:clamp(1.2rem,3vw,2rem);color:#6B3FA0;margin:20px 0;font-weight:700;z-index:1;position:relative}
+@keyframes bounce{0%,100%{transform:translateY(0) rotate(0)}25%{transform:translateY(-15px) rotate(-3deg)}75%{transform:translateY(-10px) rotate(3deg)}}
+@keyframes float{0%,100%{transform:translateY(0) rotate(0)}50%{transform:translateY(-20px) rotate(5deg)}}
+@keyframes spin{from{transform:rotate(0)}to{transform:rotate(360deg)}}
+@keyframes wiggle{0%,100%{transform:rotate(-5deg)}50%{transform:rotate(5deg)}}
+.emoji-rain{position:absolute;font-size:2.5rem;animation:fall linear infinite;z-index:0}
+@keyframes fall{0%{transform:translateY(-100vh) rotate(0);opacity:1}100%{transform:translateY(100vh) rotate(720deg);opacity:0.3}}
+.cta-btn{display:inline-block;padding:20px 50px;font-size:1.5rem;font-family:'Rubik Bubbles',cursive;background:linear-gradient(45deg,#FF6347,#FF69B4);color:#fff;border:none;border-radius:50px;cursor:pointer;text-decoration:none;box-shadow:0 8px 25px rgba(255,99,71,0.4);transition:all .3s;position:relative;z-index:1;margin-top:30px}
+.cta-btn:hover{transform:scale(1.1) rotate(-2deg);box-shadow:0 12px 35px rgba(255,99,71,0.6)}
+.section{padding:80px 20px;text-align:center}
+.section h2{font-family:'Rubik Bubbles',cursive;font-size:clamp(2rem,5vw,3.5rem);margin-bottom:40px}
+.services{background:linear-gradient(180deg,#FFF8E7,#FFECD2)}
+.services h2{color:#FF6347}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:30px;max-width:1200px;margin:0 auto;padding:0 20px}
+.card{background:#fff;border-radius:30px;padding:40px 30px;box-shadow:0 10px 40px rgba(0,0,0,0.08);transition:all .3s;border:3px solid transparent}
+.card:hover{transform:translateY(-10px) rotate(1deg);border-color:var(--fun-pink);box-shadow:0 20px 50px rgba(255,105,180,0.2)}
+.card-icon{font-size:4rem;margin-bottom:15px;display:block;animation:wiggle 2s infinite}
+.card h3{font-family:'Rubik Bubbles',cursive;font-size:1.5rem;color:#6B3FA0;margin-bottom:10px}
+.card p{color:#666;line-height:1.8;font-size:1.1rem}
+.about{background:linear-gradient(180deg,#FFECD2,#E8F8F5)}
+.about h2{color:#6B3FA0}
+.about-content{max-width:800px;margin:0 auto;font-size:1.3rem;line-height:2;color:#444}
+.about-photo{width:200px;height:200px;border-radius:50%;background:linear-gradient(135deg,var(--fun-pink),var(--fun-orange));margin:30px auto;display:flex;align-items:center;justify-content:center;font-size:5rem;box-shadow:0 10px 30px rgba(255,105,180,0.3);animation:float 3s ease-in-out infinite}
+.testimonials{background:linear-gradient(180deg,#E8F8F5,#F0E6FF)}
+.testimonials h2{color:var(--fun-green)}
+.testi-card{background:#fff;border-radius:25px;padding:30px;max-width:500px;margin:20px auto;box-shadow:0 5px 20px rgba(0,0,0,0.06);font-size:1.2rem;line-height:1.8;color:#555;position:relative}
+.testi-card::before{content:'"';font-size:5rem;color:var(--fun-pink);position:absolute;top:-10px;right:20px;font-family:serif;opacity:0.3}
+.testi-card .stars{color:#FFD700;font-size:1.5rem;margin-bottom:10px}
+.testi-card .name{font-weight:700;color:#6B3FA0;margin-top:10px}
+.contact{background:linear-gradient(180deg,#F0E6FF,#FFECD2);padding-bottom:100px}
+.contact h2{color:var(--fun-orange)}
+.contact-info{font-size:1.5rem;line-height:2.5}
+.contact-info a{color:#FF6347;text-decoration:none;font-weight:700}
+.whatsapp-float{position:fixed;bottom:30px;left:30px;width:70px;height:70px;background:#25D366;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:2.5rem;box-shadow:0 5px 25px rgba(37,211,102,0.4);z-index:999;animation:float 3s ease-in-out infinite;text-decoration:none}
+.confetti{position:fixed;pointer-events:none;z-index:9999}
+footer{background:#6B3FA0;color:#fff;padding:30px;text-align:center;font-size:1rem}
+footer a{color:#FFD700;text-decoration:none}
+.fun-counter{display:flex;justify-content:center;gap:40px;flex-wrap:wrap;margin:40px 0}
+.counter-item{text-align:center}
+.counter-num{font-family:'Rubik Bubbles',cursive;font-size:3rem;color:#FF6347}
+.counter-label{color:#6B3FA0;font-weight:700;font-size:1.1rem}
+</style>
+</head>
+<body>
+
+<div class="hero" id="top">
+  <div class="logo-title">🎪 רן הבדרן 🤡</div>
+  <div class="subtitle">✨ צחוקים, קסמים והפתעות לילדים שלכם! ✨</div>
+  <div class="subtitle" style="font-size:1.2rem;color:#FF69B4">🎈 הפנים שלהם אומרות הכל 🎈</div>
+  <a href="https://wa.me/972547546457" class="cta-btn">🎉 הזמינו עכשיו! 📞</a>
+</div>
+
+<div class="section services">
+  <h2>🎯 מה אני עושה?</h2>
+  <div class="cards">
+    <div class="card">
+      <span class="card-icon">🎭</span>
+      <h3>הופעות בדרנות</h3>
+      <p>צחוקים בלי סוף! הופעה מלאה עם בדיחות, חיקויים ואינטראקציה עם כל הילדים. מובטח שכולם יתפקעו מצחוק! 🤣</p>
+    </div>
+    <div class="card">
+      <span class="card-icon">🎂</span>
+      <h3>ימי הולדת מטורפים</h3>
+      <p>יום הולדת שהילד שלכם לא ישכח לעולם! משחקים, תחרויות, בלונים ושמחה אין סופית! 🎈🎁</p>
+    </div>
+    <div class="card">
+      <span class="card-icon">🪄</span>
+      <h3>קסמים וטריקים</h3>
+      <p>הפה שלהם ייפער! קסמים מדהימים שגורמים לילדים (ולהורים!) להישאר בשוק. איך הוא עשה את זה?! 😱✨</p>
+    </div>
+    <div class="card">
+      <span class="card-icon">🎪</span>
+      <h3>אירועים מיוחדים</h3>
+      <p>בר/בת מצווה, חגיגות גן, אירועי חברה ומשפחה — רן מגיע לכל מקום ומביא את השמחה! 🥳</p>
+    </div>
+  </div>
+</div>
+
+<div class="section about">
+  <h2>🤡 מי זה רן?</h2>
+  <div class="about-photo">🎭</div>
+  <div class="about-content">
+    <p>שמי רן, ואני <strong>אוהב לראות ילדים צוחקים</strong>. כבר שנים שאני מביא שמחה לאלפי ילדים ומשפחות ברחבי הארץ.</p>
+    <p>המשימה שלי פשוטה: <strong>לגרום לכל ילד להרגיש מיוחד, שמח ואהוב.</strong> 💛</p>
+    <p>כל הופעה מותאמת אישית לגיל הילדים ולסגנון האירוע — כי אין שני ילדים זהים! 🌈</p>
+  </div>
+  <div class="fun-counter">
+    <div class="counter-item"><div class="counter-num">5,000+</div><div class="counter-label">😂 ילדים צחקו</div></div>
+    <div class="counter-item"><div class="counter-num">500+</div><div class="counter-label">🎉 אירועים</div></div>
+    <div class="counter-item"><div class="counter-num">100%</div><div class="counter-label">😊 שביעות רצון</div></div>
+  </div>
+</div>
+
+<div class="section testimonials">
+  <h2>⭐ מה ההורים אומרים?</h2>
+  <div class="testi-card">
+    <div class="stars">⭐⭐⭐⭐⭐</div>
+    <p>רן פשוט מדהים! הילדים לא הפסיקו לצחוק שעתיים. גם אנחנו ההורים נהננו בטירוף. ממליצים בחום!</p>
+    <div class="name">— שרה ומשה, רעננה</div>
+  </div>
+  <div class="testi-card">
+    <div class="stars">⭐⭐⭐⭐⭐</div>
+    <p>יום ההולדת הכי טוב שהבת שלי חגגה. היא עדיין מדברת על זה אחרי חודש! רן הוא קסם אמיתי ✨</p>
+    <div class="name">— רחל, תל אביב</div>
+  </div>
+  <div class="testi-card">
+    <div class="stars">⭐⭐⭐⭐⭐</div>
+    <p>הזמנו את רן לגן של הילדים — 30 ילדים ישבו בשקט וצחקו. מישהו שיסביר לי איך הוא עשה את זה?! 😂</p>
+    <div class="name">— יעל, הרצליה</div>
+  </div>
+</div>
+
+<div class="section contact">
+  <h2>📞 בואו נדבר!</h2>
+  <div class="contact-info">
+    <p>📱 טלפון: <a href="tel:+972547546457">054-754-6457</a></p>
+    <p>💬 וואטסאפ: <a href="https://wa.me/972547546457">לחצו כאן!</a></p>
+    <p>📍 כל הארץ — רן מגיע אליכם! 🚗</p>
+  </div>
+  <a href="https://wa.me/972547546457?text=שלום%20רן!%20אשמח%20לשמוע%20פרטים%20על%20הופעה" class="cta-btn" style="margin-top:40px">💬 שלחו הודעה עכשיו!</a>
+</div>
+
+<a href="https://wa.me/972547546457" class="whatsapp-float">💬</a>
+
+<footer>
+  <p>🎪 רן הבדרן — מביא שמחה לכל בית! 🎪</p>
+  <p style="margin-top:10px;opacity:0.7">נבנה באהבה ❤️ על ידי <a href="#">DreamNova Consult</a></p>
+</footer>
+
+<script>
+// Emoji rain
+const emojis=['🎈','🎉','🎪','⭐','🌟','🎁','🎭','🤡','🎂','🪄','💫','🦄','🌈','🎵'];
+function createEmoji(){const e=document.createElement('div');e.className='emoji-rain';e.textContent=emojis[Math.floor(Math.random()*emojis.length)];e.style.left=Math.random()*100+'%';e.style.animationDuration=Math.random()*5+5+'s';e.style.animationDelay=Math.random()*3+'s';e.style.fontSize=Math.random()*20+20+'px';document.querySelector('.hero').appendChild(e);setTimeout(()=>e.remove(),10000)}
+setInterval(createEmoji,800);for(let i=0;i<10;i++)setTimeout(createEmoji,i*200);
+
+// Smooth scroll
+document.querySelectorAll('a[href^="#"]').forEach(a=>{a.addEventListener('click',e=>{e.preventDefault();document.querySelector(a.getAttribute('href'))?.scrollIntoView({behavior:'smooth'})})});
+
+// Counter animation
+const observer=new IntersectionObserver(entries=>{entries.forEach(e=>{if(e.isIntersecting){e.target.querySelectorAll('.counter-num').forEach(n=>{const final=n.textContent;const num=parseInt(final.replace(/[^0-9]/g,''));let current=0;const step=Math.ceil(num/50);const timer=setInterval(()=>{current+=step;if(current>=num){n.textContent=final;clearInterval(timer)}else{n.textContent=current.toLocaleString()+(final.includes('+')?'+':final.includes('%')?'%':'')}},30)});observer.unobserve(e.target)}})},{threshold:0.5});
+document.querySelectorAll('.fun-counter').forEach(el=>observer.observe(el));
+</script>
+</body>
+</html>
